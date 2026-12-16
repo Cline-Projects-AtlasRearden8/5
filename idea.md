@@ -1,0 +1,11 @@
+Problem: Healthcare professional authors (e.g., nurses, clinicians) spend 8-15 hours per book project searching through generic prompt collections that include medical claims, promotional fluff, or KDP technical details mismatched to their educational tone — and they have no centralized, filtered source. Example: A retired ICU nurse writing a memoir about patient experiences cannot find prompts that maintain dignity without sounding like a sales brochure or violating healthcare advertising norms.
+
+Who: Healthcare-worker authors (nurses, clinicians, administrators) who write educational, memoir, or patient-advocacy books and need AI prompts that respect their tone and compliance requirements. Example: Dylan Asdale, RN, founder of Asdale Dynamics, LLC (formed Oct 2026), who transitioned from bedside care to AI authoring and needs a curated directory for his own books and his audience.
+
+Today: They cope by mixing prompts from nursing forums, YouTube AI tutorials, and general prompt marketplaces — but these are inconsistent, often include inappropriate medical advertising language, and lack KDP or book-structuring categories. Example: Dylan manually assembles 20+ prompts from different sources for each book project, and his clinician colleagues report giving up on AI assistance because of the noise and irrelevant content.
+
+Alternatives: (1) PromptBase marketplace — lacks healthcare/author-specific categorization, includes promotional/ads-heavy prompts, no education filtering; (2) AI tool native prompt libraries (ChatGPT, Claude, etc.) — too generic, not focused on book/author tasks, include irrelevant content, no KDP-specific checklists, no tone compliance filtering.
+
+Why this wins: Education-focused curation with zero medical/ad content; categorized specifically by authoring need (book descriptions, marketing copy, chapter outlines, blurbs, KDP checklists); plain English friendly, "like a friend would" style; MIT-licensed; built by an author-author for author-audience; includes Asdale Dynamics, LLC credit for transparency; local-first compatible; no secrets or personal data.
+
+VERDICT: BUILD
